@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fundación Mujer Guerrera</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff5fa;
+    color: #382044;
+    line-height: 1.7;
+}
+
+:root {
+    --morado: #54256f;
+    --morado-claro: #a34c91;
+    --rosado: #e9a0c4;
+    --rosado-claro: #fff0f7;
+    --blanco: #ffffff;
+}
+
+/* ENCABEZADO */
+
+header {
+    background: linear-gradient(135deg, #54256f, #a34c91);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+header h1 {
+    font-size: 43px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 19px;
+}
+
+header .frase {
+    margin-top: 12px;
+    font-style: italic;
+}
+
+/* MENU */
+
+nav {
+    background: var(--rosado);
+    padding: 14px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+nav a {
+    display: inline-block;
+    color: #321443;
+    text-decoration: none;
+    margin: 6px 9px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* GENERAL */
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+    scroll-margin-top: 70px;
+}
+
+section h2 {
+    color: var(--morado);
+    font-size: 31px;
+    margin-bottom: 25px;
+}
+
+section h3 {
+    color: var(--morado-claro);
+    margin-bottom: 12px;
+}
+
+.texto {
+    max-width: 950px;
+    margin: auto;
+    text-align: justify;
+}
+
+.texto p {
+    margin-bottom: 15px;
+}
+
+.subtitulo {
+    max-width: 800px;
+    margin: 0 auto 30px;
+}
+
+/* INICIO */
+
+#inicio {
+    background: linear-gradient(
+        rgba(84, 37, 111, 0.90),
+        rgba(163, 76, 145, 0.88)
+    );
+    color: white;
+    padding: 100px 20px;
+}
+
+#inicio h2 {
+    color: white;
+    font-size: 40px;
+}
+
+#inicio p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 19px;
+}
+
+.boton {
+    display: inline-block;
+    background: var(--rosado);
+    color: #321443;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    margin: 20px 8px 0;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* TARJETAS */
+
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.tarjeta {
+    background: white;
+    width: 290px;
+    padding: 27px;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px #54256f18;
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px #54256f25;
+}
+
+.tarjeta h3 {
+    color: var(--morado);
+}
+
+.tarjeta p {
+    text-align: center;
+}
+
+.icono {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+/* QUIENES SOMOS */
+
+#quienes {
+    background: white;
+}
+
+/* MISION Y VISION */
+
+#mision {
+    background: #fff0f7;
+}
+
+/* OBJETIVOS */
+
+#objetivos {
+    background: white;
+}
+
+.objetivo-general {
+    max-width: 950px;
+    background: #fbe1ee;
+    padding: 28px;
+    margin: auto;
+    border-radius: 15px;
+}
+
+.objetivo-especifico {
+    max-width: 950px;
+    background: #fff0f7;
+    padding: 22px;
+    margin: 16px auto;
+    border-left: 5px solid var(--morado-claro);
+    border-radius: 10px;
+    text-align: justify;
+}
+
+/* VALORES */
+
+#valores {
+    background: #fff0f7;
+}
+
+/* SERVICIOS */
+
+#servicios {
+    background: white;
+}
+
+/* TALLERES */
+
+#talleres {
+    background: #fff0f7;
+}
+
+/* METODOLOGIA */
+
+#metodologia {
+    background: white;
+}
+
+.etapa {
+    max-width: 850px;
+    margin: 14px auto;
+    background: #fff0f7;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.etapa strong {
+    color: var(--morado);
+}
+
+/* GALERIA */
+
+#galeria {
+    background: white;
+}
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.foto {
+    background: #fff0f7;
+    width: 280px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #54256f18;
+}
+
+.foto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.foto p {
+    padding: 13px;
+    font-weight: bold;
+}
+
+/* PARTICIPAR */
+
+#participar {
+    background: #fff0f7;
+}
+
+/* PREGUNTAS FRECUENTES */
+
+#preguntas {
+    background: white;
+}
+
+details {
+    max-width: 850px;
+    margin: 13px auto;
+    padding: 18px 22px;
+    background: #fff0f7;
+    border-radius: 12px;
+    text-align: left;
+}
+
+summary {
+    color: var(--morado);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+details p {
+    margin-top: 12px;
+}
+
+/* CONTACTO */
+
+#contacto {
+    background: #fff0f7;
+}
+
+.formulario {
+    max-width: 650px;
+    background: white;
+    margin: auto;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px #54256f18;
+    text-align: left;
+}
+
+.formulario label {
+    display: block;
+    font-weight: bold;
+    margin: 13px 0 5px;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d8b4d2;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+.formulario textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.formulario button {
+    margin-top: 18px;
+}
+
+/* PRIVACIDAD */
+
+#privacidad {
+    background: white;
+}
+
+.aviso {
+    max-width: 900px;
+    margin: auto;
+    padding: 25px;
+    background: #fbe1ee;
+    border-radius: 15px;
+    text-align: justify;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background: #321443;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer p {
+    margin: 7px;
+}
+
+footer a {
+    color: #f5c5df;
+    text-decoration: none;
+}
+
+/* BOTON VOLVER ARRIBA */
+
+#volver {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: var(--morado);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    font-size: 23px;
+    cursor: pointer;
+    display: none;
+    z-index: 999;
+}
+
+#volver:hover {
+    background: var(--morado-claro);
+}
+
+/* CELULARES */
+
+@media(max-width: 700px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    #inicio h2 {
+        font-size: 29px;
+    }
+
+    nav {
+        position: relative;
+    }
+
+    nav a {
+        font-size: 13px;
+        margin: 5px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+
+    .tarjeta,
+    .foto {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header>
+    <h1>Fundación Mujer Guerrera</h1>
+    <p>Fuerza, unión y esperanza</p>
+    <p class="frase">
+        Mujeres fuertes, unidas por nuevas oportunidades.
+    </p>
+</header>
+
+<!-- MENU -->
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#quienes">Quiénes somos</a>
+    <a href="#mision">Misión y visión</a>
+    <a href="#objetivos">Objetivos</a>
+    <a href="#valores">Valores</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#talleres">Talleres</a>
+    <a href="#metodologia">Metodología</a>
+    <a href="#galeria">Galería</a>
+    <a href="#participar">Participar</a>
+    <a href="#preguntas">Preguntas</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#privacidad">Privacidad</a>
+</nav>
+
+<!-- INICIO -->
+
+<section id="inicio">
+    <h2>Bienvenidos a Mujer Guerrera</h2>
+
+    <p>
+        Somos una iniciativa social enfocada en brindar apoyo,
+        orientación y acompañamiento a mujeres que atraviesan
+        diferentes situaciones de vulnerabilidad. Buscamos promover
+        el respeto, la igualdad, la solidaridad y la autonomía,
+        fortaleciendo las capacidades de cada mujer.
+    </p>
+
+    <a href="#quienes" class="boton">Conoce nuestra fundación</a>
+    <a href="#contacto" class="boton">Contáctanos</a>
+</section>
+
+<!-- QUIENES SOMOS -->
+
+<section id="quienes">
+    <h2>¿Quiénes somos?</h2>
+
+    <div class="texto">
+        <p>
+            La Fundación Mujer Guerrera nace como una iniciativa
+            social que busca brindar apoyo, orientación y
+            acompañamiento a mujeres que atraviesan diferentes
+            situaciones económicas, familiares, laborales y sociales.
+        </p>
+
+        <p>
+            Nuestro propósito es contribuir a la construcción de
+            espacios de confianza, respeto y solidaridad, donde cada
+            mujer pueda sentirse escuchada, valorada y reconocida
+            por sus capacidades, fortalezas y experiencias.
+        </p>
+
+        <p>
+            Promovemos el fortalecimiento de la autoestima,
+            el desarrollo de habilidades, la formación y la
+            participación comunitaria, con el propósito de ampliar
+            las oportunidades de crecimiento personal y social.
+        </p>
+
+        <p>
+            El nombre Mujer Guerrera representa la fuerza,
+            la valentía, la perseverancia y la capacidad de
+            superación de las mujeres.
+        </p>
+    </div>
+</section>
+
+<!-- MISION Y VISION -->
+
+<section id="mision">
+    <h2>Misión y visión</h2>
+
+    <div class="contenedor">
+        <div class="tarjeta">
+            <div class="icono">💜</div>
+            <h3>Nuestra misión</h3>
+            <p>
+                Brindar apoyo, orientación y acompañamiento a mujeres
+                en situaciones de vulnerabilidad, promoviendo su
+                autoestima, autonomía y desarrollo de habilidades
+                mediante espacios de formación, participación
+                y solidaridad.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🌷</div>
+            <h3>Nuestra visión</h3>
+            <p>
+                Ser una iniciativa social reconocida por contribuir
+                al bienestar y desarrollo integral de las mujeres,
+                promoviendo nuevas oportunidades, igualdad,
+                participación y fortalecimiento de sus capacidades
+                dentro de la comunidad.
+            </p>
+        </div>
+    </div>
+
+    <p style="margin-top:20px;">
+        La misión y la visión son propuestas de redacción que deben
+        ser aprobadas por la fundación antes de publicarse como oficiales.
+    </p>
+</section>
+
+<!-- OBJETIVOS -->
+
+<section id="objetivos">
+    <h2>Nuestros objetivos</h2>
+
+    <div class="objetivo-general">
+        <h3>Objetivo general</h3>
+
+        <p>
+            Diseñar e implementar una página web para la Fundación
+            Mujer Guerrera, utilizando herramientas de desarrollo
+            web como HTML, CSS y JavaScript, que contribuya a
+            fortalecer su presencia digital, dar a conocer su
+            identidad institucional, divulgar sus servicios,
+            actividades y programas de apoyo, y facilitar la
+            comunicación con las mujeres de la comunidad y las
+            personas interesadas en su labor social.
+        </p>
+    </div>
+
+    <h3 style="margin-top:30px;">Objetivos específicos</h3>
+
+    <div class="objetivo-especifico">
+        <strong>1.</strong>
+        Recolectar información sobre las necesidades y características
+        de la Fundación Mujer Guerrera, identificando sus objetivos,
+        actividades, servicios y procesos de acompañamiento, con el
+        propósito de establecer los contenidos que se presentarán
+        en la página web.
+    </div>
+
+    <div class="objetivo-especifico">
+        <strong>2.</strong>
+        Diseñar la estructura y la interfaz de la página web,
+        garantizando una presentación atractiva, organizada y
+        funcional de la información institucional mediante las
+        secciones de Inicio, Quiénes somos, Misión y visión,
+        Servicios, Galería de imágenes y Contacto.
+    </div>
+
+    <div class="objetivo-especifico">
+        <strong>3.</strong>
+        Implementar la página web mediante el uso de herramientas
+        tecnológicas adecuadas, asegurando su correcto funcionamiento,
+        accesibilidad, navegación sencilla y adaptabilidad a
+        diferentes dispositivos, teniendo en cuenta la protección
+        de los datos personales y el uso responsable de la información.
+    </div>
+</section>
+
+<!-- VALORES -->
+
+<section id="valores">
+    <h2>Nuestros valores</h2>
+
+    <p class="subtitulo">
+        Los valores representan los principios que orientan
+        nuestra iniciativa y el trato hacia todas las personas.
+    </p>
+
+    <div class="contenedor">
+
+        <div class="tarjeta">
+            <div class="icono">🤝</div>
+            <h3>Respeto</h3>
+            <p>Reconocer la dignidad, las opiniones y los derechos de cada mujer.</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">💗</div>
+            <h3>Solidaridad</h3>
+            <p>Promover el apoyo mutuo y el acompañamiento comunitario.</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">⚖️</div>
+            <h3>Igualdad</h3>
+            <p>Fomentar oportunidades y participación sin discriminación.</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🌟</div>
+            <h3>Responsabilidad</h3>
+            <p>Actuar con compromiso y cuidado en nuestras actividades.</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🦋</div>
+            <h3>Autonomía</h3>
+            <p>Reconocer las capacidades y decisiones de cada mujer.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SERVICIOS -->
+
+<section id="servicios">
+    <h2>Servicios y actividades de apoyo</h2>
+
+    <p class="subtitulo">
+        La propuesta de la Fundación Mujer Guerrera contempla
+        actividades orientadas al bienestar, la formación y
+        el desarrollo integral de las mujeres.
+    </p>
+
+    <div class="contenedor">
+
+        <div class="tarjeta">
+            <div class="icono">💜</div>
+            <h3>Orientación</h3>
+            <p>Espacios de orientación para identificar necesidades y conocer alternativas de apoyo.</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🌷</div>
+            <h3>Acompañamiento</h3>
+            <p>Procesos de acompañamiento y apoyo para fortalecer el desarrollo personal.</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">📚</div>
+            <h3>Capacitación</h3>
+            <p>Actividades formativas para desarrollar habilidades y adquirir nuevos conocimientos.</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🤝</div>
+            <h3>Participación comunitaria</h3>
+            <p>Actividades que promueven la solidaridad y el trabajo en comunidad.</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🌟</div>
+            <h3>Desarrollo personal</h3>
+            <p>Iniciativas para fortalecer la autoestima y promover la autonomía.</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">💡</div>
+            <h3>Formación y habilidades</h3>
+            <p>Espacios para descubrir capacidades y construir nuevas oportunidades.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- TALLERES -->
+
+<section id="talleres">
+    <h2>Talleres y capacitaciones</h2>
+
+    <p class="subtitulo">
+        Propuestas de formación que pueden contribuir al
+        fortalecimiento de las habilidades y capacidades de las mujeres.
+    </p>
+
+    <div class="contenedor">
+
+        <div class="tarjeta">
+            <div class="icono">🌸</div>
+            <h3>Autoestima y crecimiento personal</h3>
+            <p>
+                Actividades orientadas al reconocimiento de las
+                capacidades personales y al fortalecimiento de la confianza.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🧵</div>
+            <h3>Habilidades y manualidades</h3>
+            <p>
+                Espacios de aprendizaje para desarrollar habilidades
+                prácticas y creativas.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">💼</div>
+            <h3>Emprendimiento</h3>
+            <p>
+                Formación para reconocer ideas, habilidades y
+                oportunidades de desarrollo económico.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">📖</div>
+            <h3>Formación comunitaria</h3>
+            <p>
+                Actividades para promover el aprendizaje,
+                la participación y la colaboración.
+            </p>
+        </div>
+
+    </div>
+
+    <p style="margin-top:25px;">
+        Los talleres anteriores son propuestas de contenido.
+        Su realización dependerá de la programación y disponibilidad
+        de la fundación.
+    </p>
+</section>
+
+<!-- METODOLOGIA -->
+
+<section id="metodologia">
+    <h2>Metodología del proyecto web</h2>
+
+    <p class="subtitulo">
+        Para el desarrollo de la página web se utiliza la
+        metodología en cascada, que organiza el trabajo
+        mediante etapas secuenciales.
+    </p>
+
+    <div class="etapa">
+        <strong>1. Recopilación de información:</strong>
+        identificación de las necesidades de comunicación y
+        recopilación de información de la Fundación Mujer Guerrera.
+    </div>
+
+    <div class="etapa">
+        <strong>2. Diseño:</strong>
+        definición de la estructura, apariencia visual,
+        colores y secciones de la página web.
+    </div>
+
+    <div class="etapa">
+        <strong>3. Desarrollo:</strong>
+        construcción de la página utilizando herramientas
+        y tecnologías web como HTML, CSS y JavaScript.
+    </div>
+
+    <div class="etapa">
+        <strong>4. Pruebas:</strong>
+        revisión de los enlaces, imágenes, contenidos y
+        navegación para comprobar su funcionamiento.
+    </div>
+
+    <div class="etapa">
+        <strong>5. Implementación:</strong>
+        publicación o entrega de la página según las
+        posibilidades técnicas disponibles.
+    </div>
+
+    <div class="etapa">
+        <strong>6. Mantenimiento:</strong>
+        realización de correcciones y actualizaciones
+        para conservar la información vigente.
+    </div>
+</section>
+
+<!-- GALERIA -->
+
+<section id="galeria">
+    <h2>Galería de imágenes</h2>
+
+    <p class="subtitulo">
+        Un espacio para compartir las actividades, encuentros
+        y experiencias de la Fundación Mujer Guerrera.
+    </p>
+
+    <div class="galeria">
+
+        <div class="foto">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.PRyUQJ24PU2IfBLxDFYQ8QHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3
+                 alt="Actividad de capacitación autorizada">
+            <p>Talleres y capacitaciones</p>
+        </div>
+
+        <div class="foto">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.QMC8I0N2Aw6XDuxqCDFphwHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                 alt="Actividad comunitaria autorizada">
+            <p>Actividades comunitarias</p>
+        </div>
+
+        <div class="foto">
+            <img src="https://www.coracyt.gob.mx/images/2023/abril/MUJERES.jpg"
+                 alt="Encuentro comunitario autorizado">
+            <p>Encuentros y participación</p>
+        </div>
+
+        <div class="foto">
+            <img src="https://ciudadmcy.info.ve/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-25-at-7.20.21-AM-3.jpeg"
+                 alt="Grupo de personas compartiendo">
+            <p>Unión y trabajo en equipo</p>
+        </div>
+
+        <div class="foto">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.tvvhxaPbFF3wv9G2CnCBWgHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                 alt="Personas participando en una actividad">
+            <p>Apoyo y solidaridad</p>
+        </div>
+
+        <div class="foto">
+            <img src="https://ciudadmcy.info.ve/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-25-at-7.20.21-AM-1.jpeg"
+                 alt="Personas trabajando en comunidad">
+            <p>Trabajo comunitario</p>
+        </div>
+
+        <div class="foto">
+            <img src="https://ciudadmcy.info.ve/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-25-at-7.20.21-AM-2.jpeg"
+                 alt="Personas participando en una reunión">
+            <p>Reuniones y formación</p>
+        </div>
+
+        <div class="foto">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.-UJ4LwG7PZ5RsfUOaHqPBQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                 alt="Equipo colaborando en una actividad">
+            <p>Colaboración y liderazgo</p>
+        </div>
+
+        <div class="foto">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.Iz2K1rfLwYWy2fd7kgDcpwHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                 alt="Grupo de personas trabajando juntas">
+            <p>Mujeres construyendo oportunidades</p>
+        </div>
+
+    </div>
+
+    <p style="margin-top:20px;">
+        Las fotografías deben contar con autorización para
+        su publicación y respetar la privacidad de las participantes.
+    </p>
+</section>
+
+<!-- PARTICIPAR -->
+
+<section id="participar">
+    <h2>¿Cómo puedes participar?</h2>
+
+    <p class="subtitulo">
+        La participación y la colaboración comunitaria son
+        importantes para dar a conocer iniciativas que promuevan
+        el bienestar y las oportunidades de las mujeres.
+    </p>
+
+    <div class="contenedor">
+
+        <div class="tarjeta">
+            <div class="icono">💗</div>
+            <h3>Conoce nuestra labor</h3>
+            <p>
+                Infórmate sobre los objetivos, las actividades
+                y las propuestas de la fundación.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🤝</div>
+            <h3>Apoya las iniciativas</h3>
+            <p>
+                Comparte la información institucional y ayuda
+                a dar visibilidad a las actividades.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🌷</div>
+            <h3>Participa en la comunidad</h3>
+            <p>
+                Consulta las actividades disponibles y las
+                oportunidades de participación.
+            </p>
+        </div>
+
+    </div>
+
+    <a href="#contacto" class="boton">Quiero más información</a>
+</section>
+
+<!-- PREGUNTAS FRECUENTES -->
+
+<section id="preguntas">
+    <h2>Preguntas frecuentes</h2>
+
+    <p class="subtitulo">
+        Resolvemos algunas dudas sobre la Fundación Mujer Guerrera
+        y su propuesta social.
+    </p>
+
+    <details>
+        <summary>¿Qué es la Fundación Mujer Guerrera?</summary>
+        <p>
+            Es una iniciativa social que busca brindar apoyo,
+            orientación y acompañamiento a mujeres en situaciones
+            de vulnerabilidad.
+        </p>
+    </details>
+
+    <details>
+        <summary>¿Cuál es el propósito de la fundación?</summary>
+        <p>
+            Promover el bienestar, la autoestima, la autonomía
+            y el desarrollo de habilidades de las mujeres.
+        </p>
+    </details>
+
+    <details>
+        <summary>¿Qué actividades se proponen?</summary>
+        <p>
+            Se contemplan actividades de orientación,
+            acompañamiento, capacitación y participación comunitaria.
+        </p>
+    </details>
+
+    <details>
+        <summary>¿Cómo puedo conocer las actividades?</summary>
+        <p>
+            Puedes consultar la información institucional
+            y los medios de contacto oficiales de la fundación.
+        </p>
+    </details>
+
+    <details>
+        <summary>¿Cómo puedo comunicarme con la fundación?</summary>
+        <p>
+            Puedes consultar los datos oficiales que se
+            publiquen en la sección de contacto.
+        </p>
+    </details>
+
+</section>
+
+<!-- CONTACTO -->
+
+<section id="contacto">
+    <h2>Contáctanos</h2>
+
+    <p class="subtitulo">
+        Si deseas conocer más sobre la Fundación Mujer Guerrera,
+        sus actividades o iniciativas, puedes consultar sus
+        medios oficiales de comunicación.
+    </p>
+
+    <div class="tarjeta" style="margin: auto; max-width: 650px; width: 100%;">
+        <h3>Información institucional</h3>
+
+        <p>
+            <strong>Correo electrónico:</strong><br>
+            <a href="mailto:angielinares951@gmail.com"
+               style="color: var(--morado); font-weight: bold; text-decoration: none;">
+                angielinares951@gmail.com
+            </a>
+        </p>
+
+        <!-- SEGUNDO CORREO AGREGADO -->
+
+        <p>
+            <strong>Correo electrónico 2:</strong><br>
+            <a href="mailto:aaamaria104@gmail.com"
+               style="color: var(--morado); font-weight: bold; text-decoration: none;">
+                aaamaria104@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <strong>Ubicación:</strong><br>
+            Obonuco, Pasto, Nariño, Colombia
+        </p>
+
+        <p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Obonuco%2C+Pasto%2C+Nari%C3%B1o"
+               target="_blank"
+               rel="noopener noreferrer"
+               style="color: var(--morado); font-weight: bold; text-decoration: none;">
+                Ver ubicación en Google Maps
+            </a>
+        </p>
+
+        <p>
+            <strong>WhatsApp 1:</strong><br>
+            <a href="https://wa.me/573043950115"
+               target="_blank"
+               rel="noopener noreferrer"
+               style="color: var(--morado); font-weight: bold; text-decoration: none;">
+                304 395 0115
+            </a>
+        </p>
+
+        <p>
+            <strong>WhatsApp 2:</strong><br>
+            <a href="https://wa.me/573153046888"
+               target="_blank"
+               rel="noopener noreferrer"
+               style="color: var(--morado); font-weight: bold; text-decoration: none;">
+                315 304 6888
+            </a>
+        </p>
+
+        <p style="margin-top:15px;">
+            Puedes comunicarte con nosotros mediante
+            cualquiera de estos medios de contacto.
+        </p>
+    </div>
+
+    <h3 style="margin-top:35px;">Envíanos un mensaje</h3>
+
+    <form class="formulario" id="formContacto">
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre"
+               placeholder="Escribe tu nombre" required>
+
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo"
+               placeholder="Escribe tu correo" required>
+
+        <label for="asunto">Asunto:</label>
+        <input type="text" id="asunto" name="asunto"
+               placeholder="Motivo de tu consulta" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje"
+                  placeholder="Escribe tu mensaje" required></textarea>
+
+        <label style="font-weight:normal;">
+            <input type="checkbox" id="acepto" required
+                   style="width:auto;">
+            Acepto el tratamiento de mis datos para gestionar
+            esta consulta.
+        </label>
+
+        <button type="submit" class="boton">
+            Enviar mensaje
+        </button>
+
+        <p id="respuesta" aria-live="polite"></p>
+
+    </form>
+</section>
+
+<!-- PRIVACIDAD -->
+
+<section id="privacidad">
+    <h2>Privacidad y protección de datos</h2>
+
+    <div class="aviso">
+        <p>
+            La Fundación Mujer Guerrera reconoce la importancia
+            de proteger la información personal de las personas
+            que consultan su página web y participan en sus actividades.
+        </p>
+
+        <p>
+            La información que pueda recibirse mediante los medios
+            de contacto deberá utilizarse de manera responsable,
+            respetando la privacidad y los derechos de sus titulares.
+        </p>
+
+        <p>
+            En Colombia, la protección de datos personales se
+            encuentra regulada por la Ley Estatutaria 1581 de 2012.
+        </p>
+
+        <p>
+            No se deberán publicar fotografías, testimonios ni
+            información personal de las participantes sin contar
+            con las autorizaciones correspondientes.
+        </p>
+
+        <p>
+            Antes de activar un formulario real, la fundación
+            deberá definir su política de tratamiento de datos,
+            informar su finalidad y establecer cómo se protegerá
+            la información recibida.
+        </p>
+    </div>
+</section>
+
+<!-- PIE DE PAGINA -->
+
+<footer>
+    <h3 style="color:white;">Fundación Mujer Guerrera</h3>
+
+    <p>Fuerza, unión y esperanza</p>
+
+    <p>
+        Promoviendo el respeto, la igualdad, la solidaridad
+        y la autonomía.
+    </p>
+
+    <p>
+        &copy; <span id="anio"></span>
+        Fundación Mujer Guerrera.
+    </p>
+
+    <p>Todos los derechos reservados.</p>
+</footer>
+
+<!-- BOTON VOLVER ARRIBA -->
+
+<button id="volver" aria-label="Volver al inicio"
+onclick="window.scrollTo({top:0, behavior:'smooth'})">
+↑
+</button>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// Mostrar año actual
+
+document.getElementById("anio").textContent =
+    new Date().getFullYear();
+
+// Mostrar botón para volver al inicio
+
+const botonVolver = document.getElementById("volver");
+
+window.addEventListener("scroll", function() {
+    if (window.scrollY > 300) {
+        botonVolver.style.display = "block";
+    } else {
+        botonVolver.style.display = "none";
+    }
+});
+
+// Mensaje de demostración del formulario
+
+document.getElementById("formContacto")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    document.getElementById("respuesta").textContent =
+        "El formulario es una demostración. Para recibir mensajes reales, debe conectarse a un servicio de envío seguro.";
+
+    this.reset();
+});
+
+</script>
+
+</body>
+</html>
